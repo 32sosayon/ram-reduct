@@ -4,7 +4,7 @@ After=graphical-session.target
 
 [Service]
 Type=simple
-ExecStart=%h/projects/ram-reduct/.venv/bin/python %h/projects/ram-reduct/ram_reduct.py --watch
+ExecStart=/usr/bin/python3 %h/projects/ram-reduct/ram_reduct.py --watch --interval 30
 Restart=on-failure
 RestartSec=10
 
